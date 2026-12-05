@@ -78,7 +78,3 @@ A small simulated environment where an agent builds a college timetable while th
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
 ---
-
-## Outside class
-
-I'm Head of PR for the Cultural Activity Team and the RNSIT Sports Club.
