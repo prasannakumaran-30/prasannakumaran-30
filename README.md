@@ -38,7 +38,7 @@ Two results surprised me. I'd picked a Tesseract page mode because it sounded ri
 
 `Tesseract` `Flask` `LayoutLMv3` `pytest`
 
-### ISL-Kan Translate (with K V Ketan, private for now)
+### [ISL-Kan Translate](https://github.com/prasannakumaran-30/ISL-Kan-Translate) (with K V Ketan)
 
 You sign words into an ordinary laptop webcam and confirm each one. The app then builds a Kannada sentence and reads it aloud. It uses MediaPipe hand landmarks, a Random Forest for recognition and Gemini to turn the signed words into a grammatical sentence.
 
